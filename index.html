@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi PWA — App Shell</title>
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./img/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Mi PWA</h1>
+  </header>
+
+  <nav class="menu">
+    <button class="menu__item is-active" data-view="tareas">Tareas</button>
+    <button class="menu__item" data-view="acerca">Acerca</button>
+  </nav>
+
+  <main id="vista" class="container">
+    <section id="tareas" class="vista">
+      <h2>Mis tareas</h2>
+      <p id="estado" class="estado">Cargando…</p>
+      <ul id="lista-tareas" class="lista"></ul>
+      <button id="btn-recargar" class="btn">Actualizar</button>
+    </section>
+
+    <section id="acerca" class="vista is-hidden">
+      <h2>Acerca</h2>
+      <p>Esta app muestra un App Shell (encabezado, menú y pie) con contenido dinámico (tareas) y funciona sin conexión.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>&copy; 2025 Josué — UTEQ</small>
+  </footer>
+
+  <script src="./app.js" defer></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(console.error);
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "tareas": [
+    { "id": 1, "titulo": "Comprar materiales", "descripcion": "Cinta, cartón y plumones." },
+    { "id": 2, "titulo": "Escribir README", "descripcion": "Guía simple para el profe." },
+    { "id": 3, "titulo": "Probar offline", "descripcion": "Activar modo sin conexión en el navegador." }
+  ]
+}
