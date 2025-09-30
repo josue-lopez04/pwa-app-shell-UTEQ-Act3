@@ -22,7 +22,7 @@ function renderLista(tareas = []) {
 async function cargarTareas() {
   estado.textContent = 'Cargando…';
   try {
-    // Fuerza ir a red para simular "contenido dinámico".
+
     const res = await fetch(API_URL, { cache: 'no-store' });
     const data = await res.json();
     renderLista(data.tareas);

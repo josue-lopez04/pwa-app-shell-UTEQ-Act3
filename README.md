@@ -30,9 +30,3 @@ img/icon-192.png, icon-512.png
 - El **App Shell** (HTML/CSS/JS básicos) se guarda en caché para que cargue rápido y funcione offline.  
 - Los **datos** (tareas) se piden a un JSON. Si no hay internet, se muestran los que quedaron guardados.
 
-## 6) Checklist de la rúbrica
-- [x] App Shell completo y responsivo.  
-- [x] Service Worker con caché (shell y contenido).  
-- [x] Manifest con íconos, nombre y colores.  
-- [x] Contenido dinámico integrado (lista desde JSON).  
-- [x] README claro y corto.
