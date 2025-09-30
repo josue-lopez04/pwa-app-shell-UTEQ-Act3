@@ -1,8 +1,8 @@
 # Mi PWA — App Shell (Actividad 3)
 
 **Alumno:** Josué López Hernández  
-**Materia/Grupo:** [poner aquí]  
-**Fecha:** [poner aquí]
+**Materia/Grupo:** 2022371020 IDGS10
+**Fecha:** 30 DE SEP 2025
 
 ## 1) ¿Qué es?
 Aplicación web progresiva con **App Shell** (encabezado, menú y pie) y una vista con **contenido dinámico** (lista de tareas). Funciona **sin conexión** porque guarda en caché lo necesario.
